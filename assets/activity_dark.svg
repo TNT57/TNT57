@@ -33,12 +33,12 @@
 <text x="50.0" y="200"><tspan class="key">JavaScript</tspan><tspan class="cc"> ..... </tspan><tspan class="value">1.5%</tspan></text>
 <circle cx="270.5" cy="195" r="6" fill="#8b949e"/>
 <text x="284.5" y="200"><tspan class="key">Other</tspan><tspan class="cc"> .......... </tspan><tspan class="value">2.1%</tspan></text>
-<text x="617.2" y="92" text-anchor="middle" font-size="30px" font-weight="bold" class="value">811<tspan font-size="14px" font-weight="normal" class="cc"></tspan></text>
+<text x="617.2" y="92" text-anchor="middle" font-size="30px" font-weight="bold" class="value">813<tspan font-size="14px" font-weight="normal" class="cc"></tspan></text>
 <text x="617.2" y="116" text-anchor="middle" font-size="14px" class="key">Total Contributions</text>
 <text x="617.2" y="135" text-anchor="middle" font-size="12px" class="cc">since Sep 2023</text>
-<text x="773.5" y="92" text-anchor="middle" font-size="30px" font-weight="bold" class="add">12<tspan font-size="14px" font-weight="normal" class="cc"> days</tspan></text>
+<text x="773.5" y="92" text-anchor="middle" font-size="30px" font-weight="bold" class="add">14<tspan font-size="14px" font-weight="normal" class="cc"> days</tspan></text>
 <text x="773.5" y="116" text-anchor="middle" font-size="14px" class="key">Current Streak</text>
-<text x="773.5" y="135" text-anchor="middle" font-size="12px" class="cc">Nov 25 – Dec 6</text>
+<text x="773.5" y="135" text-anchor="middle" font-size="12px" class="cc">Nov 25 – Dec 8</text>
 <text x="929.8" y="92" text-anchor="middle" font-size="30px" font-weight="bold" class="value">71<tspan font-size="14px" font-weight="normal" class="cc"> days</tspan></text>
 <text x="929.8" y="116" text-anchor="middle" font-size="14px" class="key">Longest Streak</text>
 <text x="929.8" y="135" text-anchor="middle" font-size="12px" class="cc">Sep 13 – Nov 22</text>
@@ -62,38 +62,38 @@
 <rect x="693.3" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
 <rect x="702.4" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
 <rect x="711.5" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
-<rect x="720.5" y="200.7" width="6.1" height="4.3" rx="1.5" class="add" opacity="0.41"/>
+<rect x="720.5" y="200.6" width="6.1" height="4.4" rx="1.5" class="add" opacity="0.41"/>
 <rect x="729.6" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
 <rect x="738.7" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
 <rect x="747.8" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
 <rect x="756.8" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
-<rect x="765.9" y="200.7" width="6.1" height="4.3" rx="1.5" class="add" opacity="0.41"/>
+<rect x="765.9" y="200.6" width="6.1" height="4.4" rx="1.5" class="add" opacity="0.41"/>
 <rect x="775.0" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
 <rect x="784.1" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
 <rect x="793.2" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
 <rect x="802.2" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
 <rect x="811.3" y="203.0" width="6.1" height="2.0" rx="1.5" class="cc" opacity="0.50"/>
-<rect x="820.4" y="203.0" width="6.1" height="2.0" rx="1.5" class="add" opacity="0.36"/>
-<rect x="829.5" y="191.3" width="6.1" height="13.7" rx="1.5" class="add" opacity="0.54"/>
-<rect x="838.5" y="193.9" width="6.1" height="11.1" rx="1.5" class="add" opacity="0.50"/>
-<rect x="847.6" y="203.0" width="6.1" height="2.0" rx="1.5" class="add" opacity="0.37"/>
-<rect x="856.7" y="175.9" width="6.1" height="29.1" rx="1.5" class="add" opacity="0.75"/>
-<rect x="865.8" y="193.9" width="6.1" height="11.1" rx="1.5" class="add" opacity="0.50"/>
-<rect x="874.8" y="158.0" width="6.1" height="47.0" rx="1.5" class="add" opacity="1.00"/>
-<rect x="883.9" y="172.5" width="6.1" height="32.5" rx="1.5" class="add" opacity="0.80"/>
-<rect x="893.0" y="164.8" width="6.1" height="40.2" rx="1.5" class="add" opacity="0.91"/>
-<rect x="902.1" y="187.9" width="6.1" height="17.1" rx="1.5" class="add" opacity="0.59"/>
-<rect x="911.2" y="198.2" width="6.1" height="6.8" rx="1.5" class="add" opacity="0.44"/>
-<rect x="920.2" y="199.0" width="6.1" height="6.0" rx="1.5" class="add" opacity="0.43"/>
-<rect x="929.3" y="199.0" width="6.1" height="6.0" rx="1.5" class="add" opacity="0.43"/>
-<rect x="938.4" y="195.6" width="6.1" height="9.4" rx="1.5" class="add" opacity="0.48"/>
-<rect x="947.5" y="199.0" width="6.1" height="6.0" rx="1.5" class="add" opacity="0.43"/>
-<rect x="956.5" y="198.2" width="6.1" height="6.8" rx="1.5" class="add" opacity="0.44"/>
-<rect x="965.6" y="190.5" width="6.1" height="14.5" rx="1.5" class="add" opacity="0.55"/>
-<rect x="974.7" y="192.2" width="6.1" height="12.8" rx="1.5" class="add" opacity="0.53"/>
-<rect x="983.8" y="193.0" width="6.1" height="12.0" rx="1.5" class="add" opacity="0.52"/>
-<rect x="992.8" y="199.9" width="6.1" height="5.1" rx="1.5" class="add" opacity="0.42"/>
-<rect x="1001.9" y="198.2" width="6.1" height="6.8" rx="1.5" class="add" opacity="0.44"/>
+<rect x="820.4" y="196.1" width="6.1" height="8.9" rx="1.5" class="add" opacity="0.47"/>
+<rect x="829.5" y="188.2" width="6.1" height="16.8" rx="1.5" class="add" opacity="0.58"/>
+<rect x="838.5" y="203.0" width="6.1" height="2.0" rx="1.5" class="add" opacity="0.37"/>
+<rect x="847.6" y="200.6" width="6.1" height="4.4" rx="1.5" class="add" opacity="0.41"/>
+<rect x="856.7" y="174.0" width="6.1" height="31.0" rx="1.5" class="add" opacity="0.78"/>
+<rect x="865.8" y="177.5" width="6.1" height="27.5" rx="1.5" class="add" opacity="0.73"/>
+<rect x="874.8" y="171.3" width="6.1" height="33.7" rx="1.5" class="add" opacity="0.82"/>
+<rect x="883.9" y="158.0" width="6.1" height="47.0" rx="1.5" class="add" opacity="1.00"/>
+<rect x="893.0" y="174.8" width="6.1" height="30.2" rx="1.5" class="add" opacity="0.77"/>
+<rect x="902.1" y="192.6" width="6.1" height="12.4" rx="1.5" class="add" opacity="0.52"/>
+<rect x="911.2" y="197.9" width="6.1" height="7.1" rx="1.5" class="add" opacity="0.45"/>
+<rect x="920.2" y="198.8" width="6.1" height="6.2" rx="1.5" class="add" opacity="0.44"/>
+<rect x="929.3" y="198.8" width="6.1" height="6.2" rx="1.5" class="add" opacity="0.44"/>
+<rect x="938.4" y="195.2" width="6.1" height="9.8" rx="1.5" class="add" opacity="0.48"/>
+<rect x="947.5" y="198.8" width="6.1" height="6.2" rx="1.5" class="add" opacity="0.44"/>
+<rect x="956.5" y="197.9" width="6.1" height="7.1" rx="1.5" class="add" opacity="0.45"/>
+<rect x="965.6" y="185.5" width="6.1" height="19.5" rx="1.5" class="add" opacity="0.62"/>
+<rect x="974.7" y="194.4" width="6.1" height="10.6" rx="1.5" class="add" opacity="0.50"/>
+<rect x="983.8" y="196.1" width="6.1" height="8.9" rx="1.5" class="add" opacity="0.47"/>
+<rect x="992.8" y="197.9" width="6.1" height="7.1" rx="1.5" class="add" opacity="0.45"/>
+<rect x="1001.9" y="197.9" width="6.1" height="7.1" rx="1.5" class="add" opacity="0.45"/>
 <text x="539.0" y="224" font-size="12px" class="cc">52 weeks ago</text>
 <text x="1008.0" y="224" font-size="12px" text-anchor="end" class="cc">this week</text>
 </svg>
